@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repositories version="1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <repo quality="experimental" status="unofficial">
+    <name>zerodds</name>
+    <description>ZeroDDS — Pure-Rust OMG DDS Implementation</description>
+    <homepage>https://zerodds.org</homepage>
+    <owner type="project">
+      <email>packages@zerodds.org</email>
+      <name>ZeroDDS Contributors</name>
+    </owner>
+    <source type="git">https://github.com/zero-objects/gentoo-overlay.git</source>
+    <source type="git+ssh">git+ssh://git@github.com/zero-objects/gentoo-overlay.git</source>
+  </repo>
+</repositories>

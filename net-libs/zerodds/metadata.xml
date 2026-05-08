@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="project">
+    <email>packages@zerodds.org</email>
+    <name>ZeroDDS Contributors</name>
+  </maintainer>
+  <longdescription lang="en">
+ZeroDDS is a Pure-Rust implementation of the OMG Data Distribution Service.
+Spec coverage: DDS 1.4 (DCPS) + DDSI-RTPS 2.5 + XTypes 1.3 + DDS-Security 1.2
++ DDS-XML 1.0 + DDS-XRCE 1.0 + DDS-RPC 1.0. Includes IDL 4.2 codegen for
+six languages plus seven protocol bridges (CoAP/MQTT/AMQP/WebSocket/gRPC/Zenoh).
+Validated byte-identical against Cyclone DDS / RTI Connext / eProsima Fast DDS.
+  </longdescription>
+  <upstream>
+    <bugs-to>https://github.com/zero-objects/zero-dds/issues</bugs-to>
+    <doc lang="en">https://docs.rs/zerodds-rs</doc>
+    <remote-id type="github">zero-objects/zero-dds</remote-id>
+  </upstream>
+  <use>
+    <flag name="bridges">Build the protocol bridges (CoAP/MQTT/AMQP/gRPC/WebSocket/Zenoh)</flag>
+    <flag name="security">Build the DDS-Security 1.2 plugin stack</flag>
+    <flag name="xtypes">Enable the full XTypes 1.3 TypeObject + assignability stack</flag>
+  </use>
+</pkgmetadata>
